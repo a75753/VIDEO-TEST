@@ -1,0 +1,14 @@
+node_modules/
+out/
+*.log
+.DS_Store
+Thumbs.db
+.env
+bundle_*
+frames_*
+*.mp4
+*.wav
+*.json
+!public/siffre_cave/voice.wav
+!public/stratton_upside_down/voice.wav
+!public/sfx/*.wav
